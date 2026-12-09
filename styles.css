@@ -125,11 +125,14 @@ h1 em { color: var(--blue-deep); }
 .football-seam, .football-lace { fill: none; stroke: var(--cream); stroke-linecap: round; stroke-width: 2.5; }
 .football-lace { stroke-width: 3; }
 .location-caption {
-  position: absolute; z-index: 4; color: var(--wine-dark);
-  font-size: .62rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
+  position: absolute; z-index: 4; padding: .4rem .65rem;
+  border: 1px solid rgba(74, 23, 37, .16); border-radius: 2rem;
+  background: var(--paper); box-shadow: 0 3px 10px rgba(27, 45, 70, .12);
+  color: var(--wine-dark); font-size: .62rem; font-weight: 600;
+  letter-spacing: .1em; line-height: 1.2; text-transform: uppercase;
 }
-.location-singapore { top: 7%; left: 7%; }
-.location-united-states { bottom: 5%; left: 7%; }
+.location-singapore { top: 6%; left: 6%; }
+.location-united-states { bottom: 6%; left: 6%; }
 .section-wrap { padding-right: 12%; padding-left: 12%; }
 .about { padding-top: 7.5rem; padding-bottom: 6rem; background: var(--paper); }
 .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; align-items: start; margin-top: 2.5rem; }
