@@ -1,2 +1,2 @@
 # alexandramargostrupp.github.io
-Alexandra Margo Strupp — Portfolio
+Alexandra Margo Strupp - Portfolio
